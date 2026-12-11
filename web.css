@@ -1315,7 +1315,7 @@ html:not([data-tv]) body {
   font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
-/* No entrance animations */
+/* No entrance animations
 
 [data-page]:not([inert]),
 [data-ui='media-row-item'] > div,
@@ -1325,6 +1325,7 @@ html:not([data-tv]) body {
   transform: none !important;
   top: 0 !important;
 }
+*/
 
 /* Optional: lighter on a TV */
 
