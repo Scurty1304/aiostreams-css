@@ -1305,18 +1305,17 @@ body:has(:is([data-ui='catalog-picker'], [data-ui='genre-picker'])[aria-expanded
 
 /* ── Optional ─────────────────────────────────────────────────────────── */
 
-/* Netflix background and font. Check the colour format first: if --background is stored
-   as space-separated channels in your build, use "20 20 20" instead of #141414.
+/* Netflix background and font */
 
 html.dark {
   --background: #141414;
 }
+
 html:not([data-tv]) body {
   font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
-*/
 
-/* No entrance animations
+/* No entrance animations */
 
 [data-page]:not([inert]),
 [data-ui='media-row-item'] > div,
@@ -1326,15 +1325,9 @@ html:not([data-tv]) body {
   transform: none !important;
   top: 0 !important;
 }
-*/
 
-/* ── Optional: lighter on a TV (switched off) ─────────────────────────── */
+/* Optional: lighter on a TV */
 
-/* If a TV still lags, this cuts what a weak chip finds hardest: no animation from this theme, a plain white outline instead of the blurred
-   glow, a calmer hero card (no big blurred shadow, no lift, no animated description) and a single small text shadow on the open card.
-   To switch it on, delete the comment mark on the line just below this comment and the matching one after the last rule. */
-
-/*
 html[data-tv] :is([data-ui='poster-card'], [data-ui='wide-card']),
 html[data-tv] [data-ui='media-row'] [data-ui='media-row-item'][data-open],
 html[data-tv] [data-ui='media-row-item'] [data-focus-frame],
@@ -1343,19 +1336,22 @@ html[data-tv] [data-page='home'] [data-ui='hero']:not([data-follow]),
 html[data-tv] [data-page='home'] [data-ui='hero']:not([data-follow]) [data-ui='hero-overview'] {
   transition: none !important;
 }
+
 html[data-tv] [data-ui='poster-card'][data-focus='own']:focus-visible [data-focus-frame],
 html[data-tv] [data-ui='wide-card'] [data-focus='own']:focus-visible [data-focus-frame] {
   outline: 3px solid rgb(255 255 255 / 0.9);
   box-shadow: none;
 }
+
 html[data-tv] [data-ui='media-row-item'][data-open] [data-ui='open-card'] div:has(> [data-ui^='card-preview-']) {
   text-shadow: 0 1px 3px rgb(0 0 0 / 0.9);
 }
+
 html[data-tv] [data-page='home'] [data-ui='hero']:not([data-follow]) {
   box-shadow: 0 0 0 1px var(--hero-edge);
 }
+
 html[data-tv] [data-page='home'] [data-ui='hero']:not([data-follow]):focus-within {
   scale: 1;
   box-shadow: 0 0 0 2px rgb(255 255 255 / 0.85);
 }
-*/
